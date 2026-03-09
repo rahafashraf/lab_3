@@ -1,16 +1,5 @@
 # lab_3
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Flutter Secure Storage
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/a1271b99-b540-409f-9674-d4221dbe0d59" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/134efae9-2962-41ab-90f1-192e73b91a7b" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/4b639d2f-1be4-46ab-a094-817c5a596abc" />
